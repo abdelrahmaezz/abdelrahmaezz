@@ -24,6 +24,14 @@ I build websites that load fast, stay secure, and are ready for search engines: 
 | Servers | Nginx, LiteSpeed, Linux, cPanel, Plesk, Docker, Redis |
 | SEO and analytics | Rank Math, Yoast SEO, Search Console, GA4 |
 
+## Open source plugins
+
+| Plugin | What it does |
+|---|---|
+| [Ezz Clinic Booking](https://github.com/abdelrahmaezz/ezz-clinic-booking) | Appointment form for clinics, with no double bookings |
+| [Ezz Property Listings](https://github.com/abdelrahmaezz/ezz-property-listings) | Real estate projects with area and status filters |
+| [Ezz Contact Buttons](https://github.com/abdelrahmaezz/ezz-contact-buttons) | Floating WhatsApp and call buttons in Arabic and English |
+
 ## Selected projects
 
 | Project | What it is | Built with |
