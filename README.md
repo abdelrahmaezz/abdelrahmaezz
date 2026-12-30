@@ -2,7 +2,7 @@
 
 **Senior WordPress developer and team leader** based in 6th of October City, Egypt. Open to remote work worldwide.
 
-I build websites that load fast, stay secure, and are ready for search engines: company sites, medical sites, real estate sites, and online stores, in Arabic and English. 6+ years of experience and 90+ live sites.
+I build all kinds of websites and take on anything web, from development and custom plugins to speed, security, SEO, servers and hosting, in Arabic and English. 6+ years of experience and 90+ live sites.
 
 🌐 [abdelrahman-ezz.com](https://abdelrahman-ezz.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/abdelrahman-ezz-web-developer-wordpress-frontend) · 📂 [Portfolio](https://github.com/abdelrahmaezz/portfolio)
 
